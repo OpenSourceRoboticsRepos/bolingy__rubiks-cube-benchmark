@@ -1,0 +1,6 @@
+<launch>
+
+	<node name="SequenceGenerator" pkg="sequence_generator" type="SequenceGenerator.py" respawn="false" output="screen">
+	</node>
+
+</launch>
