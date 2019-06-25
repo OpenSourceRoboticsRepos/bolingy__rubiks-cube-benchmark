@@ -112,11 +112,11 @@ class gui_state:
                                                                      column=0,
                                                                      sticky=tk.W,
                                                                      pady=4)
-        tk.Button(self.master,
-                  text='Solve', command=self.solved_color).grid(row=14,
-                                                                column=0,
-                                                                sticky=tk.W,
-                                                                pady=4)
+        #tk.Button(self.master,
+        #          text='Solve', command=self.solved_color).grid(row=14,
+        #                                                        column=0,
+        #                                                        sticky=tk.W,
+        #                                                        pady=4)
         tk.Button(self.master,
                   text='Take Actions', command=self.take_actions).grid(row=12,
                                                                 column=17,

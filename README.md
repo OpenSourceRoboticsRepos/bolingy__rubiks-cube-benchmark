@@ -6,20 +6,17 @@ In this project, we propose two benchmarking protocols that evaluate the overall
 
 ROS and basic ros packages
 
-### Installing
+### Running Sequence Generator
 
-Catkin make the provided packages before running:
+The sequence_genrator is a ROS service, given the length of the sequence, the sequence generator generates a sequence of [Rubik's cube actions](https://ruwix.com/the-rubiks-cube/notation/) for a robot to execute. To compile this package, [create a catkin workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace), and move this package to the src folder in your workspace. Compile with the following commends
 
 ```
-cd cube_benchmark_ws
+cd your_workspace
 catkin_make
 . ./devel/setup.bash
 ```
 
-
-### Running Sequence Generator
-
-Given the length of the sequence, the sequence generator generates a sequence of [Rubik's cube actions](https://ruwix.com/the-rubiks-cube/notation/) for a robot to execute. Generating action sequence is required in both of the protocols. It is implemented as a ROS service. To start the service:
+Generating action sequence is required in both of the protocols. To start the service:
 
 ```
 roslaunch sequence_generator sequence_generator.launch
@@ -40,12 +37,15 @@ This is a gui program that takes the current cube state and a sequence of action
 To run the program:
 
 ```
-python /cube_benchmark_ws/src/cube_state/src/get_state.py
+python cube_state/get_state.py
 ```
 
 Cube state is represented by color initials: O(range), R(ed), W(hite), Y(ellow), G(reen), B(lue). An example cube state input of a solved Rubik's cube is shown below:
 
 ![alt text](./img/input_example.png)
+
+By clicking the "Read" button, the program will read in the input cube state.
+
 <!--
 ## Deployment
 
