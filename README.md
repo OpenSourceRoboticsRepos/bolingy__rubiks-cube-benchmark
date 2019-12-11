@@ -25,10 +25,10 @@ roslaunch sequence_generator sequence_generator.launch
 To acquire an action sequence:
 
 ```
-rosservice call /sequence_generator num_of_rotation
+rosservice call /sequence_generator num_of_rotation trial_numumber
 ```
 
-Where num_of_rotation is an integer indicates the length of the acquiring sequence.
+Where num_of_rotation is an integer indicates the length of the acquiring sequence, and trial_number is an integer indicates the number of trial the robot is currently trying to attempt for a particular benchmark tier.
 
 ### Running cube state validator
 

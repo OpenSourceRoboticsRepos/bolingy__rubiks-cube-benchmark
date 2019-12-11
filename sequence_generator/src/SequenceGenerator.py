@@ -6,13 +6,13 @@ import rospy
 import random
 
 def get_random_sequence(req):
-	trail_num = req.trail_num
+	trial_num = req.trial_num
 	seq_length = req.seq_length	
-	if trail_num < 1 and seq_length < 1:
-		print('invalid service input: trail_num < 1 or seq_lengtb < 1')
+	if trial_num < 1 and seq_length < 1:
+		print('invalid service input: trial_num < 1 or seq_lengtb < 1')
 		return None
 
-	random.seed(9000 + trail_num)
+	random.seed(9000 + trial_num)
 	actions = ['F', 'F2', 'Fi',
 				'B', 'B2', 'Bi',
 				'U', 'U2', 'Ui',

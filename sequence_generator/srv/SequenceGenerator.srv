@@ -1,4 +1,4 @@
 int32 seq_length
-int32 trail_num
+int32 trial_num
 ---
 string[] solution
